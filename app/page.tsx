@@ -133,6 +133,18 @@ function Hero() {
             opacity: 0.55,
           }}
         />
+        <p style={{
+          fontFamily: 'var(--font-inter)',
+          fontSize: 'clamp(10px, 1vw, 13px)',
+          letterSpacing: '0.18em',
+          color: '#f5f2ee',
+          opacity: 0.35,
+          marginTop: '1.1rem',
+          textTransform: 'uppercase',
+          fontWeight: 400,
+        }}>
+          Custom built AI solutions
+        </p>
       </div>
     </section>
   )
