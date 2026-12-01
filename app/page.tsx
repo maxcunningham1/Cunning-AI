@@ -133,13 +133,26 @@ function Hero() {
             opacity: 0.55,
           }}
         />
+      </div>
+
+      {/* Centred tagline */}
+      <div style={{
+        position: 'absolute',
+        top: '50%',
+        left: 0,
+        right: 0,
+        transform: 'translateY(-50%)',
+        textAlign: 'center',
+        opacity: loaded ? 1 : 0,
+        transition: 'opacity 1.4s ease',
+        userSelect: 'none',
+      }}>
         <p style={{
           fontFamily: 'var(--font-inter)',
           fontSize: 'clamp(10px, 1vw, 13px)',
           letterSpacing: '0.18em',
           color: '#f5f2ee',
           opacity: 0.35,
-          marginTop: '1.1rem',
           textTransform: 'uppercase',
           fontWeight: 400,
         }}>
