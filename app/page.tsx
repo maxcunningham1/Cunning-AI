@@ -45,8 +45,8 @@ function Fade({ children, style }: { children: React.ReactNode; style?: React.CS
 // ─── Hero ─────────────────────────────────────────────────────────────────────
 
 const paintings = [
-  '/artworks/SK-A-4688.jpg',
   '/artworks/SK-A-5003.jpg',
+  '/artworks/SK-A-4688.jpg',
   '/artworks/image.jpg',
   '/artworks/painting.jpg',
   '/artworks/SK-A-154.jpg',
@@ -110,7 +110,7 @@ function Hero() {
       <div
         style={{
           position: 'absolute',
-          top: '8%',
+          top: '20%',
           left: 0,
           right: 0,
           transform: 'translateY(-50%)',
