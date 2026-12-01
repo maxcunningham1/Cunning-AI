@@ -110,7 +110,7 @@ function Hero() {
       <div
         style={{
           position: 'absolute',
-          top: '30%',
+          top: '12%',
           left: 0,
           right: 0,
           transform: 'translateY(-50%)',
